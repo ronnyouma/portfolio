@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Digital Transformation & Growth | Data. Code. Grow. Design.</title>
+    <meta name="description" content="NEXORA is a futuristic digital agency delivering cutting-edge software development, advanced data analytics, high-impact digital marketing, and premium graphic design.">
+    <!-- Google Fonts for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo" id="nav-logo" aria-label="NEXORA Home">
+                    <img src="./assets/Logo.png" alt="NEXORA logo" class="logo-img">
+                </a>
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="menu-toggle" id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Welcome to <span class="hero-highlight">NEXORA</span></h1>
+                    <p>Your Partner in Digital Transformation and Growth</p>
+                    <div class="tagline">DATA • CODE • GROW • DESIGN</div>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get Started</a>
+                        <a href="#services" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <!-- Data Analysis -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">📊</div>
+                            <h3>Data Analysis</h3>
+                            <p>Transform raw data into actionable insights using advanced analytics and visualization techniques.</p>
+                            <div class="service-img-container">
+                                <img src="./assets/service_data_analysis.png" alt="Data visualization dashboard screen featuring glowing charts" class="service-img">
+                            </div>
+                        </div>
+                        <ul class="service-checklist">
+                            <li><span class="check-icon">✓</span> Business Intelligence</li>
+                            <li><span class="check-icon">✓</span> Predictive Analytics</li>
+                            <li><span class="check-icon">✓</span> Data Visualization</li>
+                            <li><span class="check-icon">✓</span> Statistical Analysis</li>
+                        </ul>
+                    </div>
+
+                    <!-- Software Development -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">💻</div>
+                            <h3>Software Development</h3>
+                            <p>Build scalable, high-performance applications tailored to your business needs and objectives.</p>
+                            <div class="service-img-container">
+                                <img src="./assets/service_software_dev.png" alt="Glow development console screen displaying lines of programming code" class="service-img">
+                            </div>
+                        </div>
+                        <ul class="service-checklist">
+                            <li><span class="check-icon">✓</span> Web Applications</li>
+                            <li><span class="check-icon">✓</span> Mobile Apps</li>
+                            <li><span class="check-icon">✓</span> Cloud Solutions</li>
+                            <li><span class="check-icon">✓</span> API Development</li>
+                        </ul>
+                    </div>
+
+                    <!-- Digital Marketing -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">📢</div>
+                            <h3>Digital Marketing</h3>
+                            <p>Amplify your brand presence with strategic marketing campaigns and targeted digital strategies.</p>
+                            <div class="service-img-container">
+                                <img src="./assets/service_digital_marketing.png" alt="Digital globe with neon marketing node connections" class="service-img">
+                            </div>
+                        </div>
+                        <ul class="service-checklist">
+                            <li><span class="check-icon">✓</span> SEO & SEM</li>
+                            <li><span class="check-icon">✓</span> Social Media Marketing</li>
+                            <li><span class="check-icon">✓</span> Content Strategy</li>
+                            <li><span class="check-icon">✓</span> Brand Building</li>
+                        </ul>
+                    </div>
+
+                    <!-- Graphic Design -->
+                    <div class="service-card">
+                        <div>
+                            <div class="service-icon">🎨</div>
+                            <h3>Graphic Design</h3>
+                            <p>Create stunning visual identities and designs that captivate and engage your audience.</p>
+                            <div class="service-img-container">
+                                <img src="./assets/service_graphic_design.png" alt="Stylized 3D design canvas interface mockup" class="service-img">
+                            </div>
+                        </div>
+                        <ul class="service-checklist">
+                            <li><span class="check-icon">✓</span> Brand Identity</li>
+                            <li><span class="check-icon">✓</span> UI/UX Design</li>
+                            <li><span class="check-icon">✓</span> Marketing Materials</li>
+                            <li><span class="check-icon">✓</span> 3D Graphics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>About NEXORA</h2>
+                        <p>At NEXORA, we believe in the power of data-driven decision making, cutting-edge technology, and creative excellence to transform businesses and drive sustainable growth.</p>
+                        <p>Our team of experienced professionals combines deep industry expertise with innovative thinking to deliver solutions that exceed expectations and create lasting impact.</p>
+                        
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">✓</div>
+                                <span>10+ Successful Projects</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">✓</div>
+                                <span>Expert Team of 8+</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">✓</div>
+                                <span>5 Years Experience</span>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">✓</div>
+                                <span>24/7 Support</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Holographic HUD Founder Card -->
+                    <div class="about-image">
+                        <div class="hud-frame">
+                            <div class="hud-bracket hud-bracket-tl"></div>
+                            <div class="hud-bracket hud-bracket-tr"></div>
+                            <div class="hud-bracket hud-bracket-bl"></div>
+                            <div class="hud-bracket hud-bracket-br"></div>
+                            <img src="./assets/Founder.png" alt="Ronny O. CEO and Founder of NEXORA">
+                        </div>
+                        <div class="about-label">Ronny O.<br>CEO & Founder</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats" id="impact">
+            <div class="container">
+                <h2 class="section-title">Our Impact</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Clients Served</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>Client Satisfaction Rate</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5</h3>
+                        <p>Years in Industry</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="portfolio-grid">
+                    <!-- Project 1: Generated Image -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="./assets/project_ecommerce_analytics.png" alt="E-Commerce Analytics Dashboard HUD screen interface mockup" class="portfolio-img">
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>E-Commerce Analytics Platform</h4>
+                            <p>Real-time analytics dashboard for tracking sales, customer behavior, and market trends.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Generated Image -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="./assets/project_mobile_banking.png" alt="Mobile banking fintech smartphone app display interface" class="portfolio-img">
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Mobile Banking App</h4>
+                            <p>Secure, user-friendly mobile application with advanced features for financial transactions.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: High-Fidelity Custom SVG -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="hud-svg" aria-label="Brand guidelines visual schema">
+                                <defs>
+                                    <pattern id="svg-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                                        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(0, 242, 254, 0.08)" stroke-width="1"/>
+                                    </pattern>
+                                    <linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#a855f7" />
+                                        <stop offset="100%" stop-color="#d946ef" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#svg-grid)" />
+                                <circle cx="200" cy="125" r="70" stroke="rgba(168, 85, 247, 0.15)" stroke-width="1" stroke-dasharray="4 4" />
+                                <circle cx="200" cy="125" r="50" stroke="rgba(0, 242, 254, 0.25)" stroke-width="1.5" />
+                                <line x1="50" y1="125" x2="350" y2="125" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+                                <line x1="200" y1="20" x2="200" y2="230" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+                                <polygon points="200,80 240,150 160,150" stroke="url(#brand-grad)" stroke-width="3" fill="rgba(168, 85, 247, 0.08)" />
+                                <circle cx="200" cy="80" r="5" fill="#00f2fe" />
+                                <circle cx="240" cy="150" r="5" fill="#00f2fe" />
+                                <circle cx="160" cy="150" r="5" fill="#00f2fe" />
+                                <text x="210" y="75" fill="rgba(0, 242, 254, 0.7)" font-family="monospace" font-size="9" letter-spacing="0.5">P1: (200, 80)</text>
+                                <text x="250" y="155" fill="rgba(0, 242, 254, 0.7)" font-family="monospace" font-size="9" letter-spacing="0.5">P2: (240, 150)</text>
+                            </svg>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Brand Identity System</h4>
+                            <p>Complete brand identity including logo, color palette, typography, and design guidelines.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: High-Fidelity Custom SVG -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="hud-svg" aria-label="Social media marketing node connections graph">
+                                <rect width="100%" height="100%" fill="url(#svg-grid)" />
+                                <path d="M100 80 L200 50 M200 50 L300 90 M300 90 L280 180 M280 180 L150 200 M150 200 L100 80 M200 50 L200 130 M100 80 L200 130 M300 90 L200 130 M280 180 L200 130 M150 200 L200 130" stroke="rgba(0, 242, 254, 0.25)" stroke-width="1.5" />
+                                <circle cx="200" cy="130" r="25" fill="none" stroke="#00f2fe" stroke-width="1" opacity="0.6">
+                                    <animate attributeName="r" values="5;45" dur="4s" repeatCount="indefinite" />
+                                    <animate attributeName="opacity" values="1;0" dur="4s" repeatCount="indefinite" />
+                                </circle>
+                                <circle cx="200" cy="130" r="12" fill="#00f2fe" />
+                                <circle cx="100" cy="80" r="7" fill="#4facfe" />
+                                <circle cx="200" cy="50" r="8" fill="#a855f7" />
+                                <circle cx="300" cy="90" r="7" fill="#d946ef" />
+                                <circle cx="280" cy="180" r="9" fill="#4facfe" />
+                                <circle cx="150" cy="200" r="6" fill="#a855f7" />
+                                <rect x="220" y="115" width="70" height="20" rx="4" fill="rgba(3, 7, 18, 0.85)" stroke="rgba(0, 242, 254, 0.35)" stroke-width="1" />
+                                <text x="226" y="128" fill="#00f2fe" font-family="monospace" font-size="8" letter-spacing="0.5">+300% ENG</text>
+                            </svg>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Social Media Campaign</h4>
+                            <p>Comprehensive digital marketing campaign resulting in 300% engagement increase.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: High-Fidelity Custom SVG -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="hud-svg" aria-label="AI neural network representation schematic">
+                                <rect width="100%" height="100%" fill="url(#svg-grid)" />
+                                <g transform="translate(90, 30)">
+                                    <circle cx="30" cy="40" r="5" fill="#a855f7" />
+                                    <circle cx="30" cy="95" r="5" fill="#a855f7" />
+                                    <circle cx="30" cy="150" r="5" fill="#a855f7" />
+                                    <circle cx="100" cy="30" r="5" fill="#00f2fe" />
+                                    <circle cx="100" cy="70" r="5" fill="#00f2fe" />
+                                    <circle cx="100" cy="120" r="5" fill="#00f2fe" />
+                                    <circle cx="100" cy="160" r="5" fill="#00f2fe" />
+                                    <circle cx="170" cy="95" r="7" fill="#d946ef" />
+                                    <line x1="30" y1="40" x2="100" y2="30" stroke="rgba(255,255,255,0.12)" />
+                                    <line x1="30" y1="40" x2="100" y2="70" stroke="rgba(255,255,255,0.12)" />
+                                    <line x1="30" y1="95" x2="100" y2="70" stroke="rgba(255,255,255,0.12)" />
+                                    <line x1="30" y1="95" x2="100" y2="120" stroke="rgba(255,255,255,0.12)" />
+                                    <line x1="30" y1="150" x2="100" y2="120" stroke="rgba(255,255,255,0.12)" />
+                                    <line x1="30" y1="150" x2="100" y2="160" stroke="rgba(255,255,255,0.12)" />
+                                    <line x1="100" y1="30" x2="170" y2="95" stroke="rgba(0,242,254,0.3)" stroke-width="1.2" />
+                                    <line x1="100" y1="70" x2="170" y2="95" stroke="rgba(0,242,254,0.3)" stroke-width="1.2" />
+                                    <line x1="100" y1="120" x2="170" y2="95" stroke="rgba(0,242,254,0.3)" stroke-width="1.2" />
+                                    <line x1="100" y1="160" x2="170" y2="95" stroke="rgba(0,242,254,0.3)" stroke-width="1.2" />
+                                </g>
+                                <circle cx="275" cy="125" r="32" stroke="rgba(217, 70, 239, 0.3)" stroke-width="1.5" stroke-dasharray="5 3" />
+                                <circle cx="275" cy="125" r="22" stroke="#d946ef" stroke-width="2" />
+                                <path d="M260 125 A15 15 0 0 1 290 125" stroke="#00f2fe" stroke-width="3">
+                                    <animateTransform attributeName="transform" type="rotate" from="0 275 125" to="360 275 125" dur="5s" repeatCount="indefinite" />
+                                </path>
+                                <text x="268" y="128" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="9">AI</text>
+                            </svg>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>AI-Powered Recommendation Engine</h4>
+                            <p>Machine learning system that personalizes user experience with intelligent recommendations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: High-Fidelity Custom SVG -->
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg" class="hud-svg" aria-label="Cloud portal system graphic representation">
+                                <rect width="100%" height="100%" fill="url(#svg-grid)" />
+                                <circle cx="200" cy="120" r="50" stroke="rgba(0, 242, 254, 0.25)" stroke-width="1" />
+                                <circle cx="200" cy="120" r="40" stroke="rgba(79, 172, 254, 0.35)" stroke-width="1.5" stroke-dasharray="5 5" />
+                                <circle cx="200" cy="120" r="30" stroke="#00f2fe" stroke-width="2" />
+                                <g>
+                                    <circle cx="200" cy="80" r="3.5" fill="#d946ef" />
+                                    <circle cx="200" cy="160" r="3.5" fill="#d946ef" />
+                                    <circle cx="160" cy="120" r="3.5" fill="#4facfe" />
+                                    <circle cx="240" cy="120" r="3.5" fill="#4facfe" />
+                                    <animateTransform attributeName="transform" type="rotate" from="0 200 120" to="360 200 120" dur="10s" repeatCount="indefinite" />
+                                </g>
+                                <rect x="75" y="95" width="45" height="45" rx="5" fill="rgba(17, 24, 39, 0.85)" stroke="rgba(0, 242, 254, 0.35)" stroke-width="1.5" />
+                                <line x1="85" y1="108" x2="110" y2="108" stroke="#00f2fe" stroke-width="2" />
+                                <line x1="85" y1="117" x2="102" y2="117" stroke="#4facfe" stroke-width="2" />
+                                <line x1="85" y1="126" x2="107" y2="126" stroke="#a855f7" stroke-width="2" />
+
+                                <rect x="280" y="95" width="45" height="45" rx="5" fill="rgba(17, 24, 39, 0.85)" stroke="rgba(0, 242, 254, 0.35)" stroke-width="1.5" />
+                                <line x1="290" y1="108" x2="315" y2="108" stroke="#00f2fe" stroke-width="2" />
+                                <line x1="290" y1="117" x2="307" y2="117" stroke="#4facfe" stroke-width="2" />
+                                <line x1="290" y1="126" x2="312" y2="126" stroke="#a855f7" stroke-width="2" />
+                                <path d="M120 118 H170 M230 118 H280" stroke="rgba(0, 242, 254, 0.4)" stroke-width="1.2" stroke-dasharray="3 3" />
+                            </svg>
+                        </div>
+                        <div class="portfolio-info">
+                            <h4>Enterprise Web Portal</h4>
+                            <p>Scalable web portal handling millions of users with seamless performance and security.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>Have a project in mind or want to discuss how NEXORA can help your business? We'd love to hear from you. Get in touch with our team today!</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="info-icon" aria-hidden="true">📧</div>
+                                <div class="info-details">
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:nexora.co254@gmail.com" id="contact-email">nexora.co254@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon" aria-hidden="true">💬</div>
+                                <div class="info-details">
+                                    <h4>WhatsApp</h4>
+                                    <p><a href="https://wa.me/254799134637" target="_blank" rel="noopener" id="contact-whatsapp">+254 799 134 637</a></p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-icon" aria-hidden="true">⏰</div>
+                                <div class="info-details">
+                                    <h4>Response Time</h4>
+                                    <p>Within 24 hours</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HCI Enhanced Contact Form -->
+                    <div>
+                        <form class="contact-form" action="https://formspree.io/f/xrevvbyy" method="POST" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Your name" aria-required="true">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com" aria-required="true">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+254 (123) 456-789">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Service Interested In *</label>
+                                <select id="service" name="service" required aria-required="true">
+                                    <option value="">-- Select a service --</option>
+                                    <option value="Data Analysis">Data Analysis</option>
+                                    <option value="Software Development">Software Development</option>
+                                    <option value="Digital Marketing">Digital Marketing</option>
+                                    <option value="Graphic Design">Graphic Design</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Tell us about your project or inquiry..." aria-required="true"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;" id="submit-btn">Send Message</button>
+                            <p class="form-note">We'll get back to you as soon as possible. All fields marked with * are required.</p>
+                        </form>
+                        
+                        <!-- Form Submission Success Screen (HCI feedback) -->
+                        <div id="form-success" class="glass-card" style="display: none; padding: 48px 30px; text-align: center; border-radius: 16px; border: 1px solid rgba(0, 242, 254, 0.3); box-shadow: 0 0 30px var(--neon-cyan-glow);">
+                            <div style="font-size: 3.5rem; margin-bottom: 24px; color: var(--neon-cyan); text-shadow: 0 0 15px var(--neon-cyan-glow);" aria-hidden="true">✓</div>
+                            <h3 style="font-size: 1.75rem; margin-bottom: 12px; font-family: var(--font-heading);">Transmission Received</h3>
+                            <p style="color: var(--text-secondary); line-height: 1.7; max-width: 400px; margin: 0 auto 30px;">Thank you. Your message has been routed successfully. Our team will connect with you within 24 hours.</p>
+                            <button type="button" class="btn btn-secondary" id="reset-form-btn">Submit Another Inquiry</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta" id="start-project">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Transform Your Business?</h2>
+                    <p>Let's collaborate to create innovative solutions that drive your success</p>
+                    <a href="#contact" class="btn btn-primary">Start Your Project</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 style="background: var(--gradient-cyan-blue); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 800; font-size: 1.5rem;">NEXORA</h4>
+                    <p style="color: var(--text-muted); margin-top: 12px; font-size: 0.95rem; line-height: 1.6;">Founded by Ronny O.<br>Data. Code. Grow. Design.</p>
+
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Data Analysis</a></li>
+                        <li><a href="#services">Software Development</a></li>
+                        <li><a href="#services">Digital Marketing</a></li>
+                        <li><a href="#services">Graphic Design</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 NEXORA. All rights reserved. | Designed & Developed with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links with focus management (HCI)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const target = document.querySelector(targetId);
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Set focus to the section for keyboard navigation support
+                    target.setAttribute('tabindex', '-1');
+                    target.focus({ preventScroll: true });
+                }
+            });
+        });
+
+        // Mobile menu drawer toggle
+        const menuToggle = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', !isExpanded);
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu drawer when link is clicked (HCI - prevents blocking view)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Form submission intercept with visual feedback (HCI best practice)
+        const contactForm = document.getElementById('contactForm');
+        const formSuccess = document.getElementById('form-success');
+        const resetFormBtn = document.getElementById('reset-form-btn');
+
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Transmitting...';
+
+            const formData = new FormData(contactForm);
+
+            // Send post request to Formspree
+            fetch(contactForm.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => {
+                if (response.ok) {
+                    // Smooth visual transition to success message
+                    contactForm.style.display = 'none';
+                    formSuccess.style.display = 'block';
+                    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    contactForm.reset();
+                } else {
+                    response.json().then(data => {
+                        if (Object.hasOwn(data, 'errors')) {
+                            alert(data["errors"].map(error => error.message).join(", "));
+                        } else {
+                            alert("Oops! There was a problem submitting your form. Please try again.");
+                        }
+                    });
+                }
+            })
+            .catch(error => {
+                alert("Network error: Could not complete message transmission. Please check your connection.");
+            })
+            .finally(() => {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Send Message';
+            });
+        });
+
+        resetFormBtn.addEventListener('click', () => {
+            formSuccess.style.display = 'none';
+            contactForm.style.display = 'block';
+        });
+
+        // Intersection Observer scroll animation
+        const observerOptions = {
+            threshold: 0.05,
+            rootMargin: '0px 0px -40px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Class-based fade in elements
+        const animateElements = document.querySelectorAll(
+            '.service-card, .portfolio-item, .stat-item, .about-text, .hud-frame, .contact-info, .contact-form'
+        );
+
+        animateElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(25px)';
+            el.style.transition = 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+            
+            // Add custom helper CSS transition trigger class
+            observer.observe(el);
+        });
+
+        // Dynamic observer trigger helper
+        const observerCallback = (entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        };
+        
+        const scrollObserver = new IntersectionObserver(observerCallback, observerOptions);
+        animateElements.forEach(el => scrollObserver.observe(el));
+    </script>
+</body>
+</html>
