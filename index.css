@@ -1167,23 +1167,30 @@ footer {
 }
 
 @media (max-width: 768px) {
-    /* Mobile drawer menu - HCI friendly */
+    /* Mobile full-screen menu - HCI friendly */
     .nav-links {
         display: none; /* Controlled via JS drawer class */
         position: fixed;
         top: 0;
+        left: 0;
         right: 0;
         bottom: 0;
-        width: 280px;
-        background: rgba(3, 7, 18, 0.96);
+        width: 100vw;
+        height: 100vh;
+        background: rgba(3, 7, 18, 0.98); /* Dark background to fully cover section contents */
         backdrop-filter: blur(20px);
         -webkit-backdrop-filter: blur(20px);
         flex-direction: column;
-        padding: 100px 40px;
-        gap: 32px;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+        gap: 36px;
         z-index: 999;
-        border-left: 1px solid var(--border-color);
-        box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+    }
+
+    .nav-links a {
+        font-size: 22px;
+        font-weight: 600;
     }
     
     .nav-links.active {
