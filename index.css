@@ -730,10 +730,6 @@ nav {
     filter: drop-shadow(0 0 12px var(--neon-cyan-glow));
 }
 
-.stat-item:nth-child(even) h3 {
-    background: var(--gradient-purple-magenta);
-    filter: drop-shadow(0 0 12px var(--neon-purple-glow));
-}
 
 .stat-item p {
     font-size: 1.05rem;
