@@ -726,12 +726,13 @@ nav {
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    text-shadow: 0 0 20px var(--neon-cyan-glow);
+    /* Use drop-shadow filter instead of text-shadow to prevent gradient occlusion on transparent text */
+    filter: drop-shadow(0 0 12px var(--neon-cyan-glow));
 }
 
 .stat-item:nth-child(even) h3 {
     background: var(--gradient-purple-magenta);
-    text-shadow: 0 0 20px var(--neon-purple-glow);
+    filter: drop-shadow(0 0 12px var(--neon-purple-glow));
 }
 
 .stat-item p {
